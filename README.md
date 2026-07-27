@@ -62,17 +62,6 @@ outputs/toy_paths.svg
 outputs/image_sensitivity.svg
 ```
 
-## Why This Is Useful for the PhD Application
-
-This is a deliberately small project. It shows a concrete entry point into diffusion sensitivity analysis:
-
-1. implement a closed form score,
-2. compute an analytic first order sensitivity,
-3. compare the prediction with actual model changes after data interventions,
-4. visualize the result in both toy and image like settings.
-
-The next natural step is to replace the closed form score with a neural score model and test whether the same prediction tracks retraining or fine tuning behavior.
-
 ## Reference
 
 Christopher Scarvelis and Justin Solomon. *Sensitivity Analysis for Diffusion Models*. Under review, 2025.
