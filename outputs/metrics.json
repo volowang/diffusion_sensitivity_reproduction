@@ -1,0 +1,17 @@
+{
+  "image_like": {
+    "mean_actual_norm": 0.036181432495794336,
+    "mean_predicted_norm": 0.028193144280104682,
+    "mean_residual_norm": 0.007988288215689655,
+    "norm_correlation": 0.9847657611434955,
+    "relative_l1_error": 0.22078418859200782
+  },
+  "toy": {
+    "mean_actual_norm": 0.12340079405890743,
+    "mean_final_path_error": 0.001059677207338714,
+    "mean_predicted_norm": 0.0813481139351245,
+    "mean_residual_norm": 0.04205268012378324,
+    "norm_correlation": 0.9717314177869538,
+    "relative_l1_error": 0.34078127652653384
+  }
+}
